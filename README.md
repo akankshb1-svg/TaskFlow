@@ -1,47 +1,15 @@
-"# TaskFlow"  
-""  
-"A professional Task Management System built with the MERN stack (MongoDB, Express.js, React.js, Node.js)."  
-""  
-"## Tech Stack"  
-"- MongoDB"  
-"- Express.js"  
-"- React.js"  
-"- Node.js"  
-""  
-"## Folder Structure"  
-'```text'  
-"/TaskFlow"  
-"  /backend           # Node.js + Express API"  
-"    /config          # Environment & database configuration"  
-"    /controllers     # Route handlers / business logic"  
-"    /models          # Mongoose schemas"  
-"    /routes          # Express route definitions"  
-"    /middleware      # Custom middleware"  
-"  /frontend          # React.js application"  
-"    /src"  
-"      /components    # Reusable UI components"  
-"      /pages         # Route-specific page components"  
-"      /api           # API service functions"  
-"      /context       # React Context providers"  
-"      /hooks         # Custom React hooks"  
-"      /utils         # Helper functions"  
-'```'  
-""  
-"## Getting Started"  
-""  
-"### Backend"  
-'```bash'  
-"cd backend"  
-"npm install"  
-"npm run dev"  
-'```'  
-""  
-"### Frontend"  
-'```bash'  
-"cd frontend"  
-"npm install"  
-"npm start"  
-'```'  
-""  
-"## License"  
-"MIT" 
+# TaskFlow
+
+A Task Management System built with the MERN stack.
+
+## Planned Features
+- Create, view, update and delete tasks
+- Mark tasks as completed
+- Task priority (Low, Medium, High)
+- Search and filter tasks
+
+## Tech Stack
+MongoDB, Express.js, React.js, Node.js
+
+## Status
+In development
